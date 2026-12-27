@@ -1,0 +1,18 @@
+node_modules/
+probe.html
+view.jpg
+phone.jpg
+lean.jpg
+levels.jpg
+online-*.jpg
+.DS_Store
+.env
+.env.*
+dist/
+.wrangler/
+
+# Screenshots written by the browser checks. The curated ones live in review/.
+flat-*.jpg
+mobile-*.jpg
+tea-*.jpg
+!review/*.jpg

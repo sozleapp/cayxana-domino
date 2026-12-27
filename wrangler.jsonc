@@ -1,0 +1,15 @@
+// Cloudflare Workers config. Deploy with: npm run deploy (needs a free
+// Cloudflare account; run `npx wrangler login` once first).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cayxana-domino",
+  "main": "worker.mjs",
+  "compatibility_date": "2025-09-01",
+  "assets": { "directory": "./dist", "binding": "ASSETS" },
+  "durable_objects": {
+    "bindings": [{ "name": "ROOMS", "class_name": "Room" }]
+  },
+  // The Free plan only allows SQLite-backed Durable Objects.
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Room"] }],
+  "observability": { "enabled": true }
+}
