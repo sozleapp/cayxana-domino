@@ -129,6 +129,16 @@ The first prototype used a background panorama. This edition builds the room and
 
 The arm solver and fingers follow procedural targets. Occasional tile and sleeve intersections are possible. The head scan has animated gaze and blinking but lacks selectable facial expressions. All audio is synthesized, including the new room bed, which has not yet been judged by ear. Master mute silences scheduled sounds at once. Current optimizations include merged static furniture and a 1.7 pixel-ratio cap. Profile on devices before claiming a frame rate.
 
+## Licence
+
+The code is released under the [MIT licence](LICENSE). It does not cover the third-party material below, which keeps its own terms:
+
+- The head scan and its maps (LeePerrySmith.glb, Map-COL.jpg and Infinite-Level_02_Tangent_SmoothUV.jpg) are under [CC BY 3.0](LeePerrySmith_License.txt) and need attribution.
+- cafe.mp3 is based on a public domain recording.
+- Three.js has its own [MIT licence](Three-LICENSE.txt).
+
+Çayxana.html is a build that contains all of these, so keep the credits if you share it.
+
 ## Assets and attribution
 
 Keep LeePerrySmith.glb, Map-COL.jpg, Infinite-Level_02_Tangent_SmoothUV.jpg and carpet.jpg beside people.js. Its scan reader expects this particular GLB layout. A replacement face rig will need a compatible import path. cafe.mp3 is "Restaurant ambience" by stephan (pdsounds.org, public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Restaurant_ambience.ogg)), converted to mono with its loop seam crossfaded. Preserve [the scan license](LeePerrySmith_License.txt), [Three.js license](Three-LICENSE.txt) and in-game credits.
